@@ -87,7 +87,7 @@ A modern web application focused on responsive interfaces, interactive animation
 ## Contributions
 
 <div align="center">
-  <img src="https://gh-heat.anishroy.com/api/beone4k/svg?darkMode=true&transparent=true&colors=30303d,4c1d95,6d28d9,9333ea,c084fc&v=2" width="100%" alt="Contribution Graph" />
+  <img src="./contributions.svg" width="100%" alt="Contribution Graph" />
 </div>
 
 <br>
