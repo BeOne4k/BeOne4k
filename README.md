@@ -17,6 +17,12 @@
   <img src="./about.svg" width="100%" alt="About me" />
 </div>
 
+<div align="center">
+  <a href="mailto:bokhonskyi.illia@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-4C1D95?style=for-the-badge&logo=gmail&logoColor=E9D5FF" alt="Email" />
+  </a>
+</div>
+
 <br>
 
 ## Technology
