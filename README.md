@@ -50,24 +50,9 @@ Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,visualstudio,vscode,postman&theme=dark" />
 
-<br>
-
-## 03 — Philosophy
-
-> Simplicity is the ultimate form of complexity.
-
-- Clean architecture over quick solutions.
-- Understanding over memorizing.
-- Consistency over motivation.
-- Progress over perfection.
-
-<br>
-
 ---
 
 <div align="center">
-
-  <p><b>LESS NOISE. MORE CODE.</b></p>
 
   <img src="https://komarev.com/ghpvc/?username=beone4k&color=7C3AED&style=flat-square&label=VISITORS" />
 
