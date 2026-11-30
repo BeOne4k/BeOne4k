@@ -23,10 +23,6 @@ Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
 <br>
 
-Frontend Developer at [voeemsog.com](https://voeemsog.com)
-
-<br>
-
 ## Technology
 
 **Backend**
