@@ -28,6 +28,8 @@
   <code style="color:#C4B5FD;">status:</code> <code style="color:#E9D5FF;">Always improving</code>
 </div>
 
+<br>
+
 Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
 <br>
