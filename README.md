@@ -39,7 +39,7 @@ Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
 **Tools & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,visualstudio,vscode,postman&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman&theme=dark" />
 
 <br>
 
