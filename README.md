@@ -43,6 +43,41 @@ Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
 <br>
 
+## Projects
+
+**01 / Vanta — Mini Container Orchestrator**
+
+A collaborative project exploring container orchestration and distributed systems, inspired by Kubernetes.
+
+![Java](https://img.shields.io/badge/Java-4C1D95?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4C1D95?style=flat-square)
+![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-4C1D95?style=flat-square)
+![In Progress](https://img.shields.io/badge/In_Progress-7C3AED?style=flat-square)
+
+<br>
+
+**02 / DiceBound — RPG Platform**
+
+A full-stack RPG platform featuring dice-based combat, character progression, missions and inventory management.
+
+![C#](https://img.shields.io/badge/C%23-4C1D95?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-4C1D95?style=flat-square)
+![Angular](https://img.shields.io/badge/Angular-4C1D95?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-4C1D95?style=flat-square)
+![EF Core](https://img.shields.io/badge/EF_Core-4C1D95?style=flat-square)
+
+<br>
+
+**03 / [Voeemsog](https://voeemsog.com) — Frontend**
+
+A modern web application focused on responsive interfaces, interactive animations and frontend architecture.
+
+![Angular](https://img.shields.io/badge/Angular-4C1D95?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-4C1D95?style=flat-square)
+![SCSS](https://img.shields.io/badge/SCSS-4C1D95?style=flat-square)
+
+<br>
+
 ## Contributions
 
 <div align="center">
