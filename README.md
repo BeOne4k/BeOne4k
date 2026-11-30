@@ -7,6 +7,16 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=A78BFA&center=true&vCenter=true&width=500&lines=C%23+%2F+ASP.NET+%2F+ANGULAR." />
 
+  <br>
+
+<div align="center">
+  <a href="mailto:bokhonskyi.illia@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-4C1D95?style=for-the-badge&logo=gmail&logoColor=E9D5FF" alt="Email" />
+  </a>
+</div>
+
+<br>
+
 </div>
 
 <br>
@@ -15,14 +25,6 @@
 
 <div align="center">
   <img src="./about.svg" width="100%" alt="About me" />
-</div>
-
-<br>
-
-<div align="center">
-  <a href="mailto:bokhonskyi.illia@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-4C1D95?style=for-the-badge&logo=gmail&logoColor=E9D5FF" alt="Email" />
-  </a>
 </div>
 
 <br>
