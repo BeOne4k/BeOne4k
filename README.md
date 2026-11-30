@@ -5,7 +5,7 @@
 
   <h3>FULL-STACK DEVELOPER / .NET</h3>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=A78BFA&center=true&vCenter=true&width=500&lines=Backend+is+where+I+belong.;Code.+Break.+Fix.+Repeat.;Creating+bugs+since+2024." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=A78BFA&center=true&vCenter=true&width=500&lines=C#+/+ASP.NET+/+ANGULAR.;Code.+Break.+Fix.+Repeat.;Creating+bugs+since+2024." />
 
 </div>
 
