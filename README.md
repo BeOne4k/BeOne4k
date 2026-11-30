@@ -15,18 +15,18 @@
 
 <br>
 
-## 01 — About
+<h2>01 — About</h2>
 
-```yaml
-name: Illia
-role: Full-Stack Developer
-focus: Backend Development
-location: Tbilisi, Georgia
-main_language: C#
-framework: .NET
-frontend: Angular
-status: Always improving
-```
+<div align="left">
+  <code style="color:#C4B5FD;">name:</code> <code style="color:#E9D5FF;">Illia</code><br>
+  <code style="color:#C4B5FD;">role:</code> <code style="color:#E9D5FF;">Full-Stack Developer</code><br>
+  <code style="color:#C4B5FD;">focus:</code> <code style="color:#E9D5FF;">Backend Development</code><br>
+  <code style="color:#C4B5FD;">location:</code> <code style="color:#E9D5FF;">Tbilisi, Georgia</code><br>
+  <code style="color:#C4B5FD;">main_language:</code> <code style="color:#E9D5FF;">C#</code><br>
+  <code style="color:#C4B5FD;">framework:</code> <code style="color:#E9D5FF;">.NET</code><br>
+  <code style="color:#C4B5FD;">frontend:</code> <code style="color:#E9D5FF;">Angular</code><br>
+  <code style="color:#C4B5FD;">status:</code> <code style="color:#E9D5FF;">Always improving</code>
+</div>
 
 Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
