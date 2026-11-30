@@ -87,7 +87,7 @@ A modern web application focused on responsive interfaces, interactive animation
 ## Contributions
 
 <div align="center">
-  <img src="./contributions.svg" width="100%" alt="Contribution Graph" />
+  <img src="./contributions.svg?v=3" width="100%" alt="Contribution Graph" />
 </div>
 
 <br>
