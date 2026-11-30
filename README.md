@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:7C3AED,100:4C1D95&height=200&section=header&text=ILLIA&fontSize=80&fontColor=E9D5FF&fontAlignY=40&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:7C3AED,100:4C1D95&height=200&section=header&text=QUYX&fontSize=80&fontColor=E9D5FF&fontAlignY=40&animation=fadeIn" />
 
   <h3>FULL-STACK DEVELOPER / .NET</h3>
 
