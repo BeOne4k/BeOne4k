@@ -73,37 +73,33 @@ days = {
     for day in week["contributionDays"]
 }
 
-# Use the official GitHub contribution count
 total = calendar["totalContributions"]
 
 CELL = 11
 GAP = 3
 STEP = CELL + GAP
 LEFT = 40
-TOP = 48
+TOP = 25
 
 first_sunday = START - timedelta(
     days=(START.weekday() + 1) % 7
 )
 
 weeks = (TODAY - first_sunday).days // 7 + 1
+
 width = LEFT + weeks * STEP + 15
-height = 180
+height = 157
 
 svg = [
     f'<svg xmlns="http://www.w3.org/2000/svg" '
     f'width="{width}" height="{height}" '
     f'viewBox="0 0 {width} {height}">',
 
-    '<g font-family="Arial, sans-serif">',
-
-    # Contribution counter aligned to the left
-    f'<text x="3" y="18" '
-    f'font-size="13" fill="#DDD6FE">'
-    f'{total} contributions in the last year</text>'
+    '<g font-family="Arial, sans-serif">'
 ]
 
 # Weekday labels
+
 for label, row in [("Mon", 1), ("Wed", 3), ("Fri", 5)]:
     svg.append(
         f'<text x="3" y="{TOP + row * STEP + 9}" '
@@ -120,6 +116,7 @@ current = START
 last_month_x = -100
 
 # Generate calendar cells
+
 while current <= TODAY:
     offset = (current - first_sunday).days
     column = offset // 7
@@ -129,10 +126,11 @@ while current <= TODAY:
     y = TOP + row * STEP
 
     # Month labels
+
     if current.day == 1 or current == START:
         if x - last_month_x >= 28:
             svg.append(
-                f'<text x="{x}" y="38" '
+                f'<text x="{x}" y="15" '
                 f'font-size="11" fill="#A78BFA">'
                 f'{months[current.month - 1]}</text>'
             )
@@ -156,8 +154,9 @@ while current <= TODAY:
     current += timedelta(days=1)
 
 # Activity legend
+
 legend_x = width - 130
-legend_y = 158
+legend_y = 135
 
 svg.append(
     f'<text x="{legend_x - 28}" y="{legend_y + 9}" '
@@ -180,6 +179,7 @@ svg.append("</g>")
 svg.append("</svg>")
 
 # Save SVG
+
 Path("contributions.svg").write_text(
     "\n".join(svg),
     encoding="utf-8"
