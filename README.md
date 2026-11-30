@@ -52,13 +52,9 @@ Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
 ## Contributions
 
-## Contributions
-
 <div align="center">
-  <img src="https://ghchart.xqsit94.in/dark:7c3aed/beone4k" width="100%" alt="Contribution Graph" />
+  <img src="https://gh-heat.anishroy.com/api/beone4k/svg?mode=dark&bg=0d1117&colors=30303d,4c1d95,6d28d9,9333ea,c084fc" width="100%" alt="Contribution Graph" />
 </div>
-
-<br>
 
 <br>
 
