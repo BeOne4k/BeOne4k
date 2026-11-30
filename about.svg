@@ -40,8 +40,4 @@
 
   </g>
 
-  <circle cx="760" cy="220" r="4" fill="#C084FC"/>
-  <circle cx="760" cy="220" r="9" fill="none"
-          stroke="#C084FC" opacity=".3"/>
-
 </svg>
