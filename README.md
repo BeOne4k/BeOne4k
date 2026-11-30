@@ -15,7 +15,7 @@
 
 <br>
 
-<h2>01 — About</h2>
+<h2>About</h2>
 
 <div align="left">
   <code style="color:#C4B5FD;">name:</code> <code style="color:#E9D5FF;">Illia</code><br>
@@ -34,7 +34,7 @@ Frontend Developer at [voeemsog.com](https://voeemsog.com)
 
 <br>
 
-## 02 — Technology
+## Technology
 
 **Backend**
 
