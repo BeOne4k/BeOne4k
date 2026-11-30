@@ -6,7 +6,7 @@ from datetime import datetime, date, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
-USERNAME = os.environ.get("GITHUB_USERNAME", "beone4k")
+USERNAME = os.environ.get("GITHUB_USERNAME", "quyxdev")
 TOKEN = os.environ["GH_TOKEN"]
 
 TIMEZONE = ZoneInfo("Asia/Tbilisi")
@@ -73,11 +73,8 @@ days = {
     for day in week["contributionDays"]
 }
 
-total = sum(
-    day["contributionCount"]
-    for day in days.values()
-    if START <= date.fromisoformat(day["date"]) <= TODAY
-)
+# Use the official GitHub contribution count
+total = calendar["totalContributions"]
 
 CELL = 11
 GAP = 3
@@ -100,11 +97,13 @@ svg = [
 
     '<g font-family="Arial, sans-serif">',
 
-    f'<text x="{LEFT}" y="18" '
+    # Contribution counter aligned to the left
+    f'<text x="3" y="18" '
     f'font-size="13" fill="#DDD6FE">'
     f'{total} contributions in the last year</text>'
 ]
 
+# Weekday labels
 for label, row in [("Mon", 1), ("Wed", 3), ("Fri", 5)]:
     svg.append(
         f'<text x="3" y="{TOP + row * STEP + 9}" '
@@ -120,6 +119,7 @@ months = [
 current = START
 last_month_x = -100
 
+# Generate calendar cells
 while current <= TODAY:
     offset = (current - first_sunday).days
     column = offset // 7
@@ -128,6 +128,7 @@ while current <= TODAY:
     x = LEFT + column * STEP
     y = TOP + row * STEP
 
+    # Month labels
     if current.day == 1 or current == START:
         if x - last_month_x >= 28:
             svg.append(
@@ -138,8 +139,10 @@ while current <= TODAY:
             last_month_x = x
 
     day = days.get(current.isoformat(), {})
+
     count = day.get("contributionCount", 0)
     level = day.get("contributionLevel", "NONE")
+
     color = COLORS.get(level, COLORS["NONE"])
 
     svg.append(
@@ -152,6 +155,7 @@ while current <= TODAY:
 
     current += timedelta(days=1)
 
+# Activity legend
 legend_x = width - 130
 legend_y = 158
 
@@ -175,6 +179,7 @@ svg.append(
 svg.append("</g>")
 svg.append("</svg>")
 
+# Save SVG
 Path("contributions.svg").write_text(
     "\n".join(svg),
     encoding="utf-8"
