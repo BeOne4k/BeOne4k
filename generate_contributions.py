@@ -180,7 +180,7 @@ svg.append("</svg>")
 
 # Save SVG
 
-Path("contributions.svg").write_text(
+Path("activity.svg").write_text(
     "\n".join(svg),
     encoding="utf-8"
 )
