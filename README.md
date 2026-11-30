@@ -1,38 +1,80 @@
-<h1 align="left">Hey 👋</h1>
 
-###
+<div align="center">
 
-<p align="left">My name is Illia, and I'm a full-stack developer.</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:242424,100:080808&height=200&section=header&text=ILLIA&fontSize=80&fontColor=ffffff&fontAlignY=40&animation=fadeIn" />
 
-###
+  <h3>FULL-STACK DEVELOPER / .NET</h3>
 
-<h2 align="left">About me</h2>
-<h3 align="left">Frontend Developer of <a href="https://voeemsog.com">voeemsog.com</a></h3>
+  <p>
+    <i>Building systems. Breaking limits.</i>
+  </p>
 
-###
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=888888&center=true&vCenter=true&width=500&lines=Backend+is+where+I+belong.;Code.+Break.+Fix.+Repeat.;Creating+bugs+since+2024." />
 
-<p align="left">✨ Creating bugs since 2024<br></p>
-
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
 </div>
 
-###
+<br>
+
+## 01 — About
+
+```yaml
+name: Illia
+role: Full-Stack Developer
+focus: Backend Development
+location: Tbilisi, Georgia
+main_language: C#
+framework: .NET
+frontend: Angular
+status: Always improving
+```
+
+Frontend Developer at [voeemsog.com](https://voeemsog.com)
+
+<br>
+
+## 02 — Technology
+
+<div align="left">
+
+  **Backend**
+
+  <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
+
+  **Frontend**
+
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,scss&theme=dark" />
+
+  **Database**
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" />
+
+  **Tools & Infrastructure**
+
+  <img src="https://skillicons.dev/icons?i=git,github,linux,visualstudio,vscode,postman&theme=dark" />
+
+</div>
+
+<br>
+
+## 03 — Philosophy
+
+> Simplicity is the ultimate form of complexity.
+
+- Clean architecture over quick solutions.
+- Understanding over memorizing.
+- Consistency over motivation.
+- Progress over perfection.
+
+<br>
+
+---
+
+<div align="center">
+
+  <p><b>LESS NOISE. MORE CODE.</b></p>
+
+  <img src="https://komarev.com/ghpvc/?username=beone4k&color=242424&style=flat-square&label=VISITORS" />
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:242424,100:080808&height=100&section=footer" />
+
+</div>
