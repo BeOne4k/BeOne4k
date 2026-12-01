@@ -5,7 +5,7 @@
 
   <h3>FULL-STACK DEVELOPER / .NET</h3>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=A78BFA&center=true&vCenter=true&width=500&lines=C%23+%2F+ASP.NET+%2F+ANGULAR." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=A78BFA&center=true&vCenter=true&width=500&lines=C%23+%2F+ASP.NET+%2F+ANGULAR" />
 
   <br>
 
