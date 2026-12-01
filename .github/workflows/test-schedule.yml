@@ -1,0 +1,18 @@
+name: Test Schedule
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test automatic execution
+        run: |
+          echo "Scheduler is working"
+          date -u
