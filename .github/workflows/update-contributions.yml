@@ -3,7 +3,7 @@ name: Update Contribution Graph
 
 on:
   schedule:
-    - cron: "15,45 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
