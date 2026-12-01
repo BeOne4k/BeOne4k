@@ -23,6 +23,8 @@
 
 ## About
 
+<br>
+
 <div align="center">
   <img src="./about.svg" width="100%" alt="About me" />
 </div>
