@@ -84,10 +84,10 @@ A modern web application focused on responsive interfaces, interactive animation
 
 <br>
 
-## Contributions
+## Activity Graph
 
 <div align="center">
-  <img src="./activity.svg" width="100%" alt="Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/quyxdev/quyxdev/main/activity.svg?v=2" width="100%" alt="Activity Graph" />
 </div>
 
 ---
