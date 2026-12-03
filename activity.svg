@@ -48,8 +48,8 @@
 <text x="880.00" y="250" text-anchor="middle" font-size="10" fill="#A78BFA">Dec</text>
 <text x="450.00" y="266" text-anchor="middle" font-size="11" fill="#A78BFA">Months</text>
 <text x="16" y="115.00" text-anchor="middle" font-size="11" fill="#A78BFA" transform="rotate(-90 16 115.00)">Contributions</text>
-<path d="M 60.00 215.00 L 60.00 212.71 L 134.55 215.00 L 209.09 215.00 L 283.64 155.57 L 358.18 31.00 L 432.73 130.43 L 507.27 154.43 L 581.82 215.00 L 656.36 213.86 L 730.91 215.00 L 805.45 195.57 L 880.00 169.29 L 880.00 215.00 Z" fill="url(#activityFill)"/>
-<polyline points="60.00,212.71 134.55,215.00 209.09,215.00 283.64,155.57 358.18,31.00 432.73,130.43 507.27,154.43 581.82,215.00 656.36,213.86 730.91,215.00 805.45,195.57 880.00,169.29" fill="none" stroke="#A855F7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60.00 215.00 L 60.00 212.71 L 134.55 215.00 L 209.09 215.00 L 283.64 155.57 L 358.18 31.00 L 432.73 130.43 L 507.27 154.43 L 581.82 215.00 L 656.36 213.86 L 730.91 215.00 L 805.45 195.57 L 880.00 165.86 L 880.00 215.00 Z" fill="url(#activityFill)"/>
+<polyline points="60.00,212.71 134.55,215.00 209.09,215.00 283.64,155.57 358.18,31.00 432.73,130.43 507.27,154.43 581.82,215.00 656.36,213.86 730.91,215.00 805.45,195.57 880.00,165.86" fill="none" stroke="#A855F7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="60.00" cy="212.71" r="4" fill="#C084FC"><title>Jan: 2 contributions</title></circle>
 <circle cx="134.55" cy="215.00" r="4" fill="#C084FC"><title>Feb: 0 contributions</title></circle>
 <circle cx="209.09" cy="215.00" r="4" fill="#C084FC"><title>Mar: 0 contributions</title></circle>
@@ -61,6 +61,6 @@
 <circle cx="656.36" cy="213.86" r="4" fill="#C084FC"><title>Sep: 1 contributions</title></circle>
 <circle cx="730.91" cy="215.00" r="4" fill="#C084FC"><title>Oct: 0 contributions</title></circle>
 <circle cx="805.45" cy="195.57" r="4" fill="#C084FC"><title>Nov: 17 contributions</title></circle>
-<circle cx="880.00" cy="169.29" r="4" fill="#C084FC"><title>Dec: 40 contributions</title></circle>
+<circle cx="880.00" cy="165.86" r="4" fill="#C084FC"><title>Dec: 43 contributions</title></circle>
 </g>
 </svg>
